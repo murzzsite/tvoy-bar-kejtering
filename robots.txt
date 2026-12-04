@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tvoy-bar-kejtering/blog/preview/
 
 Sitemap: https://murzzsite.github.io/tvoy-bar-kejtering/sitemap.xml

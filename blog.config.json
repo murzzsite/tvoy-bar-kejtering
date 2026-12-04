@@ -1,0 +1,40 @@
+{
+  "siteName": "Твой Бар",
+  "siteUrl": "https://murzzsite.github.io/tvoy-bar-kejtering",
+  "lang": "ru",
+  "repo": "murzzsite/tvoy-bar-kejtering",
+  "ref": "",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о выездном баре и барном кейтеринге: сколько стоит бар на свадьбу, корпоратив и день рождения, что входит, как посчитать коктейли и алкоголь на гостя.",
+  "homeTitle": "Статьи о выездном баре",
+  "author": {
+    "name": "Твой Бар",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Посчитаем бар под ваше событие",
+  "ctaText": "Расскажите дату, число гостей, площадку и формат вечера. Соберём предложение и смету: от 55 000 ₽, итог считаем индивидуально.",
+  "ctaButton": "Рассчитать бар",
+  "ctaUrl": "/#order",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "2444109d9da4edfbe784461e9b81aa6a",
+  "previewSecret": "31de22b0351151b2",
+  "theme": {
+    "bg": "var(--bg)",
+    "surface": "var(--paper)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--ink2)",
+    "line": "var(--line)",
+    "accent": "var(--olive)",
+    "accent-soft": "color-mix(in srgb, var(--lime) 22%, #ffffff)"
+  }
+}

@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Golos+Text:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="motion.css">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="blog/blog.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +42,7 @@
   "sameAs": ["https://tvoy-bar.ru/", "https://vk.ru/tvoy_bar_msk", "https://t.me/tvoy_bar", "https://youtube.com/@tvoy-barru"]
 }
 </script>
+<link rel="alternate" type="application/rss+xml" title="Блог" href="feed.xml">
 </head>
 <body id="top">
 <a class="skip" href="#main">К содержимому</a>
@@ -55,7 +57,7 @@
       <a href="#show" data-roll>Шоу</a>
       <a href="#reviews" data-roll>Отзывы</a>
       <a href="#faq" data-roll>Вопросы</a>
-    </nav>
+    <!-- BLOGNAV:START --><a href="blog/">Блог</a><!-- BLOGNAV:END --></nav>
     <a class="tel" href="tel:+79957876676">+7 995 787-66-76</a>
     <a class="btn btn--head" href="#order" data-magnetic><span>Рассчитать бар</span></a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
@@ -346,6 +348,22 @@
 </section>
 
 <!-- FAQ -->
+<!-- BLOG:START -->
+<section class="b-home" id="blog">
+  <div class="container">
+    <div class="b-home__head"><div><p class="section-tag">Блог</p><h2>Статьи о выездном баре</h2></div><a class="b-more" href="blog/">Все статьи</a></div>
+    <div class="b-grid"><article class="b-card">
+  <a class="b-card__img" href="blog/vyezdnoy-bar-na-svadbu/"><img src="img/blog/vyezdnoy-bar-na-svadbu.jpg" alt="Ледяной блок с цветами на свадебной барной стойке" loading="lazy"></a>
+  <div class="b-card__body">
+    <div class="b-meta"><span class="b-chip">Свадьба</span><time datetime="2026-12-04">4 декабря 2026</time><span>7 мин чтения</span></div>
+    <h3><a href="blog/vyezdnoy-bar-na-svadbu/">Выездной бар на свадьбу: сколько стоит и что входит</a></h3>
+    <p>Сколько стоит выездной бар на свадьбу в Москве и МО, что входит в смету от 55 000 ₽, сколько коктейлей и барменов нужно на ваших гостей и как не переплатить.</p>
+    <a class="b-more" href="blog/vyezdnoy-bar-na-svadbu/">Читать статью</a>
+  </div>
+</article></div>
+  </div>
+</section>
+<!-- BLOG:END -->
 <section class="faq" id="faq" aria-labelledby="faqH">
   <div class="wrap faq__grid">
     <h2 id="faqH" data-reveal>Частые вопросы про выездной бар</h2>
